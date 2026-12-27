@@ -7,6 +7,10 @@ hide:
 
 ##### 2026
 
+Reviewer:
+
+* [Nature Scientific Data](https://www.nature.com/sdata/)
+
 Member of the program committee:
 
 * [IDCC'26](https://dcc.ac.uk/events/idcc26), Reviewer
