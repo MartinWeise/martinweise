@@ -1,5 +1,15 @@
 # Jetbrains
 .idea/
+.cache/
 
 # Artifacts
 site/
+
+# Environment
+.env
+venv/
+
+# Generated
+*.css
+*.css.map
+.sass-cache/
